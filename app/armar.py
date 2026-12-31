@@ -91,7 +91,7 @@ def piezas(c):
 def compactar(py):
     """Python ya compilado y su biblioteca en un solo archivo: el antivirus revisa muchos menos, y Nijimiya instala y abre antes."""
     lib = py / "Lib"
-    compileall.compile_dir(lib, quiet=2, legacy=True, invalidation_mode=PycInvalidationMode.UNCHECKED_HASH)
+    compileall.compile_dir(lib, quiet=2, stripdir=str(lib), legacy=True, invalidation_mode=PycInvalidationMode.UNCHECKED_HASH)      # stripdir: sin el nombre de la carpeta donde se armó
     for f in [f for f in lib.rglob("*.py") if "cv2" not in f.parts]:      # OpenCV lee los suyos como texto
         if f.with_suffix(".pyc").exists():
             f.unlink()
