@@ -1,0 +1,16 @@
+# Solo arma la carpeta del programa. El instalador se hace en instalador/ (ver armar.py).
+appId: local.nijimiya.app
+productName: Nijimiya
+copyright: Nijimiya
+directories: { output: instalador, buildResources: recursos }
+files: [electron-listo/**, modelos.json, package.json, "!node_modules"]
+asar: true
+npmRebuild: false
+electronLanguages: [es, en-US]
+extraResources:
+  - { from: programa, to: programa }
+  - { from: python, to: python }
+  - { from: llama, to: llama }
+win:
+  target: [{ target: dir, arch: [x64] }]
+  icon: recursos/icono.ico

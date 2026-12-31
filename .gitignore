@@ -1,0 +1,10 @@
+# lo que se baja o se crea al usar o armar el programa
+node_modules/
+__pycache__/
+*.pyc
+electron-listo/
+# tus mangas y lo que guarda Nijimiya cuando se abre con iniciar.bat
+datos/
+*.log
+# el instalador va en Releases, no aquí
+Instalar Nijimiya.exe

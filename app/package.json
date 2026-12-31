@@ -1,0 +1,31 @@
+{
+  "name": "nijimiya",
+  "productName": "Nijimiya",
+  "version": "1.11.1",
+  "description": "Traduce manga al español en tu computadora",
+  "author": "Nijimiya",
+  "private": true,
+  "type": "module",
+  "main": "electron-listo/main.js",
+  "scripts": {
+    "revisar": "tsc --noEmit && tsc --noEmit -p electron",
+    "pantalla": "vite build",
+    "ventana": "tsc -p electron",
+    "probar": "vite"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "electron": "45.8.2",
+    "electron-builder": "26.18.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "typescript": "7.1.2",
+    "vite": "8.4.6"
+  },
+  "allowScripts": {
+    "electron@45.8.2": true
+  }
+}

@@ -1,0 +1,12 @@
+[
+  { "ruta": "manga-ocr/vocab.txt", "url": "https://huggingface.co/l0wgear/manga-ocr-2025-onnx/resolve/main/vocab.txt", "bytes": 24072, "sha256": "344fbb6b8bf18c57839e924e2c9365434697e0227fac00b88bb4899b78aa594d" },
+  { "ruta": "ppocr-rec.yml", "url": "https://huggingface.co/PaddlePaddle/PP-OCRv6_medium_rec_onnx/resolve/main/inference.yml", "bytes": 150580, "sha256": "991b700facf5b50a7de193468207d5f4255b538dde0d312ae3b7c7a9b6873129" },
+  { "ruta": "bubble-seg.onnx", "url": "https://huggingface.co/mednasserallah/manga109-segmentation-bubble-onnx/resolve/main/manga109_segmentation_bubble_1024.onnx", "bytes": 11845329, "sha256": "593cae61f4c9ffc773fee34d55c28069390d19415c24dc04600f983311618ea3" },
+  { "ruta": "manga-ocr/encoder_model.onnx", "url": "https://huggingface.co/l0wgear/manga-ocr-2025-onnx/resolve/main/encoder_model.onnx", "bytes": 22356885, "sha256": "f87668ae0f62d6f032dac6b213e8c0fea84cd15895ac8cab624cc9a2f49d4a27" },
+  { "ruta": "ppocr-rec.onnx", "url": "https://huggingface.co/PaddlePaddle/PP-OCRv6_medium_rec_onnx/resolve/main/inference.onnx", "bytes": 76554979, "sha256": "9c09abf0957f7968c7586464b7397b84ad2387a0497a351af40e9acc71b673ba" },
+  { "ruta": "comic-text-detector.onnx", "url": "https://huggingface.co/mayocream/comic-text-detector-onnx/resolve/main/comic-text-detector.onnx", "bytes": 94669756, "sha256": "1a86ace74961413cbd650002e7bb4dcec4980ffa21b2f19b86933372071d718f" },
+  { "ruta": "manga-ocr/decoder_model.onnx", "url": "https://huggingface.co/l0wgear/manga-ocr-2025-onnx/resolve/main/decoder_model.onnx", "bytes": 118053454, "sha256": "6b1fb216d542c4b2a4fa5b9d7ae3522081eb85fb959d2cecd28055af956a8a5e" },
+  { "ruta": "bubble-text-detector.onnx", "url": "https://huggingface.co/ogkalu/comic-text-and-bubble-detector/resolve/main/detector.onnx", "bytes": 168481531, "sha256": "065744e91c0594ad8663aa8b870ce3fb27222942eded5a3cc388ce23421bd195" },
+  { "ruta": "lama-manga.onnx", "url": "https://huggingface.co/ogkalu/lama-manga-onnx-dynamic/resolve/main/lama-manga-dynamic.onnx", "bytes": 206291843, "sha256": "de31ffa5ba26916b8ea35319f6c12151ff9654d4261bccf0583a69bb095315f9" },
+  { "ruta": "Hy-MT3-7B-Q4_K_M.gguf", "url": "https://huggingface.co/tencent/Hy-MT3-7B-GGUF/resolve/main/Hy-MT3-7B-Q4_K_M.gguf", "bytes": 5145531232, "sha256": "e08a5098918c6615e1a84fbe714637237bfdc832e17761bdde4bb65878eb17c9" }
+]
